@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nguessan Akaki Koffi Samuel Hugues — Mon Site</title>
+<style>
+/* --- STYLE GLOBAL WIKIPÉDIA --- */
+body {
+  background: #f6f6f6;
+  color: #202122;
+  font-family: sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #3366cc;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- BARRE DU HAUT --- */
+.wiki-header {
+  background: #ffffff;
+  border-bottom: 1px solid #a2a9b1;
+  padding: 15px 20px;
+}
+.wiki-logo {
+  font-family: 'Linux Libertine', Georgia, Times, serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #202122;
+}
+
+/* --- LE CORPS (SIDEBAR + CONTENU) --- */
+.wiki-body {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-top: none;
+  min-height: 100vh;
+}
+
+/* --- MENU DE GAUCHE --- */
+.wiki-sidebar {
+  width: 160px;
+  padding: 15px;
+  font-size: 12px;
+  border-right: 1px solid #eaecf0;
+  background: #f8f9fa;
+}
+.wiki-sidebar h4 {
+  margin: 15px 0 5px 0;
+  font-size: 11px;
+  color: #54595d;
+  border-bottom: 1px solid #c8ccd1;
+  padding-bottom: 2px;
+}
+.wiki-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wiki-sidebar li {
+  margin-bottom: 5px;
+}
+
+/* --- CONTENU PRINCIPAL --- */
+.wiki-main {
+  flex: 1;
+  padding: 20px 30px;
+  min-width: 0;
+}
+
+/* --- TITRE AVEC PENTAGRAMME --- */
+.wiki-title {
+  font-family: 'Linux Libertine', Georgia, Times, serif;
+  font-size: 28px;
+  font-weight: normal;
+  margin: 0 0 10px 0;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #a2a9b1;
+  display: flex;
+  align-items: center;
+  gap: 12px; 
+}
+
+.pentagram {
+  flex-shrink: 0;
+}
+
+/* --- TEXTE --- */
+.wiki-content p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+.wiki-content h2 {
+  font-family: 'Linux Libertine', Georgia, Times, serif;
+  font-size: 22px;
+  font-weight: normal;
+  border-bottom: 1px solid #a2a9b1;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  padding-bottom: 3px;
+}
+.wiki-list {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+.wiki-list li {
+  margin-bottom: 5px;
+}
+
+/* --- ENCADRÉ INFOBOX (À DROITE) --- */
+.infobox {
+  float: right;
+  width: 260px;
+  background: #f8f9fa;
+  border: 1px solid #a2a9b1;
+  margin: 0 0 15px 20px;
+  padding: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  box-sizing: border-box;
+}
+.infobox h3 {
+  text-align: center;
+  background: #ccf;
+  margin: -10px -10px 10px -10px;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.infobox img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #c8ccd1;
+  margin-bottom: 10px;
+}
+.infobox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.infobox th {
+  text-align: left;
+  vertical-align: top;
+  padding: 5px 5px 5px 0;
+  width: 35%;
+  border-top: 1px solid #eaecf0;
+}
+.infobox td {
+  vertical-align: top;
+  padding: 5px 0;
+  border-top: 1px solid #eaecf0;
+}
+
+/* --- VERSION TÉLÉPHONE --- */
+@media (max-width: 768px) {
+  .wiki-sidebar {
+    display: none;
+  }
+  .wiki-main {
+    padding: 15px;
+  }
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 20px 0;
+  }
+  .wiki-title {
+    font-size: 22px;
+  }
+}
+
+/* --- VERSION PDF / IMPRESSION --- */
+@media print {
+  body {
+    background: #ffffff; 
+  }
+  .wiki-header {
+    display: none; 
+  }
+  .wiki-sidebar {
+    display: none; 
+  }
+  .wiki-body {
+    border: none; 
+  }
+  .wiki-main {
+    padding: 0; 
+  }
+  a {
+    color: #000000; 
+    text-decoration: none;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- BARRE DU HAUT -->
+<header class="wiki-header">
+  <div class="wiki-logo">Bienvenue sur mon site</div>
+</header>
+
+<div class="wiki-body">
+  <!-- MENU DE GAUCHE -->
+  <aside class="wiki-sidebar">
+    <h4>Navigation</h4>
+    <ul>
+      <li><a href="#">Page d’accueil</a></li>
+      <li><a href="#">Portails thématiques</a></li>
+      <li><a href="#">Article au hasard</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <h4>Contribuer</h4>
+    <ul>
+      <li><a href="#">Débuter sur Wikipédia</a></li>
+      <li><a href="#">Aide</a></li>
+      <li><a href="#">Modifications récentes</a></li>
+    </ul>
+    <h4>Outils</h4>
+    <ul>
+      <li><a href="#">Pages liées</a></li>
+      <li><a href="#">Suivi des pages liées</a></li>
+      <li><a href="#">Téléverser un fichier</a></li>
+      <li><a href="#">Pages spéciales</a></li>
+      <li><a href="#">Lien permanent</a></li>
+    </ul>
+  </aside>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="wiki-main">
+    
+    <!-- LE TITRE AVEC LE PENTAGRAMME -->
+    <h1 class="wiki-title">
+      <svg class="pentagram" viewBox="0 0 100 100" width="28" height="28" fill="none" stroke="#202122" stroke-width="6" stroke-linejoin="round">
+        <path d="M50 5 L65 85 L10 35 L90 35 L35 85 Z"/>
+      </svg>
+      Nguessan Akaki Koffi Samuel Hugues
+    </h1>
+    
+    <!-- LE TEXTE ET L'ENCADRÉ -->
+    <div class="wiki-content">
+      
+      <!-- ENCADRÉ INFOBOX À DROITE AVEC LA PHOTO -->
+      <div class="infobox">
+        <h3>Nguessan Akaki Koffi Samuel Hugues</h3>
+        
+        <img src="https://i.postimg.cc/XY2hXZDh/IMG-20261201-221240-944.jpg" alt="Photo de Nguessan">
+        
+        <table>
+          <tr>
+            <th>Nationalité</th>
+            <td>Ivoirien</td>
+          </tr>
+          <tr>
+            <th>Continent</th>
+            <td>Afrique</td>
+          </tr>
+          <tr>
+            <th>Formation</th>
+            <td>Institut Polytechnique</td>
+          </tr>
+          <tr>
+            <th>Classe</th>
+            <td>L1 Informatique</td>
+          </tr>
+          <tr>
+            <th>Spécialité</th>
+            <td>Cybersécurité</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- TON TEXTE -->
+      <p><strong>Je suis un étudiant <a href="#">ivoirien</a></strong>, actuellement inscrit en première année de <a href="#">licence informatique</a> à l'<a href="#">Institut Polytechnique</a>.</p>
+
+      <h2>Études et formation</h2>
+      <p>En première année (L1), j'ai choisi d'orienter mon parcours vers le domaine pointu de la <strong>cybersécurité</strong>. Cette spécialité me permet d'acquérir les compétences nécessaires pour protéger les systèmes d'information, sécuriser les réseaux et comprendre les enjeux de la sécurité numérique.</p>
+
+      <h2>Mes passions</h2>
+      <p>En dehors de mes études, j'ai plusieurs passions qui rythment mon quotidien :</p>
+      <ul class="wiki-list">
+        <li><strong>Le Basket-ball</strong> : Un sport d'équipe dynamique que j'apprécie pour son énergie et son esprit de compétition.</li>
+        <li><strong>Les jeux vidéo</strong> : Un univers passionnant qui me permet de me divertir, de développer ma stratégie et de découvrir de nouvelles histoires.</li>
+        <li><strong>Les mangas</strong> : Une véritable passion pour la lecture, les histoires captivantes et la culture japonaise.</li>
+      </ul>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>
