@@ -1,3 +1,4 @@
+/* --- STYLE GLOBAL WIKIPÉDIA --- */
 body {
   background: #f6f6f6;
   color: #202122;
@@ -12,17 +13,16 @@ a {
   color: #3366cc;
   text-decoration: none;
 }
-
 a:hover {
   text-decoration: underline;
 }
 
+/* --- BARRE DU HAUT --- */
 .wiki-header {
   background: #ffffff;
   border-bottom: 1px solid #a2a9b1;
   padding: 15px 20px;
 }
-
 .wiki-logo {
   font-family: 'Linux Libertine', Georgia, Times, serif;
   font-size: 20px;
@@ -32,6 +32,7 @@ a:hover {
   margin: 0 auto;
 }
 
+/* --- LE CORPS --- */
 .wiki-body {
   max-width: 950px;
   margin: 0 auto;
@@ -42,10 +43,12 @@ a:hover {
   box-sizing: border-box;
 }
 
+/* --- CONTENU PRINCIPAL --- */
 .wiki-main {
   padding: 25px 35px;
 }
 
+/* --- TITRE AVEC PENTAGRAMME --- */
 .wiki-title {
   font-family: 'Linux Libertine', Georgia, Times, serif;
   font-size: 28px;
@@ -55,18 +58,18 @@ a:hover {
   border-bottom: 1px solid #a2a9b1;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 12px; 
 }
 
 .pentagram {
   flex-shrink: 0;
 }
 
+/* --- TEXTE --- */
 .wiki-content p {
   font-size: 14px;
   margin-bottom: 15px;
 }
-
 .wiki-content h2 {
   font-family: 'Linux Libertine', Georgia, Times, serif;
   font-size: 22px;
@@ -76,16 +79,15 @@ a:hover {
   margin-bottom: 10px;
   padding-bottom: 3px;
 }
-
 .wiki-list {
   margin-left: 20px;
   margin-bottom: 20px;
 }
-
 .wiki-list li {
   margin-bottom: 5px;
 }
 
+/* --- ENCADRÉ INFOBOX (À DROITE) --- */
 .infobox {
   float: right;
   width: 260px;
@@ -97,7 +99,6 @@ a:hover {
   line-height: 1.4;
   box-sizing: border-box;
 }
-
 .infobox h3 {
   text-align: center;
   background: #ccf;
@@ -106,19 +107,16 @@ a:hover {
   font-size: 14px;
   font-weight: bold;
 }
-
 .infobox img {
   width: 100%;
   height: auto;
   border: 1px solid #c8ccd1;
   margin-bottom: 10px;
 }
-
 .infobox table {
   width: 100%;
   border-collapse: collapse;
 }
-
 .infobox th {
   text-align: left;
   vertical-align: top;
@@ -126,49 +124,44 @@ a:hover {
   width: 35%;
   border-top: 1px solid #eaecf0;
 }
-
 .infobox td {
   vertical-align: top;
   padding: 5px 0;
   border-top: 1px solid #eaecf0;
 }
 
+/* --- VERSION TÉLÉPHONE --- */
 @media (max-width: 768px) {
   .wiki-main {
     padding: 15px;
   }
-
   .infobox {
     float: none;
     width: 100%;
     margin: 0 0 20px 0;
   }
-
   .wiki-title {
     font-size: 22px;
   }
 }
 
+/* --- VERSION PDF / IMPRESSION --- */
 @media print {
   body {
-    background: #ffffff;
+    background: #ffffff; 
   }
-
   .wiki-header {
-    display: none;
+    display: none; 
   }
-
   .wiki-body {
-    border: none;
+    border: none; 
     max-width: 100%;
   }
-
   .wiki-main {
-    padding: 0;
+    padding: 0; 
   }
-
   a {
-    color: #000000;
+    color: #000000; 
     text-decoration: none;
   }
 }
